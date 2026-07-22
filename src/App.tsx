@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
+import Canzoni from './pages/Canzoni';
 
 // Placeholder component for other routes
 function Placeholder({ title }: { title: string }) {
@@ -22,7 +23,7 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="biografia" element={<Placeholder title="Biografia" />} />
           <Route path="discografia" element={<Placeholder title="Discografia" />} />
-          <Route path="canzoni" element={<Placeholder title="Canzoni" />} />
+          <Route path="canzoni" element={<Canzoni />} />
           <Route path="tour" element={<Placeholder title="Tour e Concerti" />} />
           <Route path="foto" element={<Placeholder title="Galleria Fotografica" />} />
           <Route path="video" element={<Placeholder title="Video" />} />
@@ -34,3 +35,4 @@ export default function App() {
     </BrowserRouter>
   );
 }
+
