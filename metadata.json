@@ -1,0 +1,6 @@
+{
+  "name": "Ligabue Fan Experience",
+  "description": "Portale informativo e fan site non ufficiale dedicato a Luciano Ligabue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
